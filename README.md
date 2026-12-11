@@ -64,3 +64,27 @@ AI Quiz Zone uses a FastAPI backend to process quiz-generation requests. The bac
 ## Project Title
 
 AI Quiz Zone – AI-Based Android Quiz Application
+
+## Application Screenshots
+
+### Login Screen
+![Login Screen](screenshots/login.png)
+
+### Home Screen
+![Home Screen](screenshots/home.png)
+
+### AI Quiz Generator
+![AI Quiz Generator](screenshots/quiz%20generator.png)
+
+### Quiz Questions
+![Quiz Questions](screenshots/quiz%20questions.png)
+
+### Quiz Result
+![Quiz Result](screenshots/quiz%20result.png)
+
+### Result Details
+![Result Details](screenshots/result%202.png)
+
+### Profile Screens
+![Profile Top](screenshots/profile%201.png)
+![Profile Bottom](screenshots/profile%202.png)
