@@ -1,116 +1,66 @@
-\# AI Quiz Zone
+# AI Quiz Zone
 
+**AI Quiz Zone** is an AI-powered Android application designed to help students create and practice multiple-choice quizzes on different topics using Artificial Intelligence.
 
+## About the Project
 
-AI Quiz Zone is an Android application that allows students to generate quizzes on different topics using Artificial Intelligence.
+AI Quiz Zone allows students to generate quizzes by entering a topic, selecting a difficulty level, and choosing the number of questions. Students can attempt quizzes, view their results, track their performance, and revise previously studied topics.
 
+## Features
 
+- User Registration and Login
+- Google Sign-In
+- AI-Based MCQ Generation
+- Custom Topic Selection
+- Difficulty Level Selection
+- Custom Number of Questions
+- Quiz Attempt and Results
+- Quiz History
+- Performance Analytics
+- Bookmarks
+- Smart Revision
+- Daily Challenge
+- Random Quiz
+- Multiple User Accounts
 
-\## Features
+## Technologies Used
 
+**Android Development**
+- Kotlin
+- Android Studio
+- Jetpack Compose
+- Firebase Authentication
 
+**Backend Development**
+- Python
+- FastAPI
+- Google Gemini AI API
 
-\- User Registration and Login
+## Project Structure
 
-\- Google Sign-In
+The Android project contains the following main directories:
 
-\- AI-Based MCQ Generation
+- `app/` – Android application source code
+- `app/src/main/` – Main application files
+- `app/src/main/java/` – Kotlin source code
 
-\- Select Topic, Difficulty Level, and Number of Questions
+## Backend Integration
 
-\- Quiz Attempt and Result Screen
+AI Quiz Zone uses a FastAPI backend to process quiz-generation requests. The backend communicates with the Google Gemini AI API to generate multiple-choice questions according to the user's selected topic and preferences.
 
-\- Quiz History
+## Installation and Setup
 
-\- Performance Analytics
+1. Clone the repository.
+2. Open the project in Android Studio.
+3. Configure your own Firebase project.
+4. Place your Firebase `google-services.json` file inside the `app/` directory.
+5. Configure the backend URL.
+6. Build and run the application.
 
-\- Bookmarks
+## Developer
 
-\- Smart Revision
+**Qirat Nisa Akbar**
 
-\- Daily Challenge
+## Project Title
 
-\- Random Quiz
-
-\- Multiple User Accounts
-
-
-
-\## Technologies Used
-
-
-
-\### Android Application
-
-\- Kotlin
-
-\- Android Studio
-
-\- Jetpack Compose
-
-\- Firebase Authentication
-
-
-
-\### Backend
-
-\- Python
-
-\- FastAPI
-
-\- Google Gemini AI API
-
-
-
-\## Project Structure
-
-
-
-\- `app/` – Android application source code
-
-\- `app/src/main/` – Main application files
-
-\- `app/src/main/java/` – Kotlin source code
-
-
-
-\## Backend
-
-
-
-The application communicates with a FastAPI backend, which processes quiz-generation requests using Google Gemini AI.
-
-
-
-\## Installation
-
-
-
-1\. Clone this repository.
-
-2\. Open the project in Android Studio.
-
-3\. Configure your own Firebase project.
-
-4\. Add your Firebase `google-services.json` file inside the `app/` folder.
-
-5\. Configure the backend URL.
-
-6\. Build and run the application.
-
-
-
-\## Developer
-
-
-
-\*\*Qirat Nisa Akbar\*\*
-
-
-
-\## Project
-
-
-
-AI Quiz Zone – Android Application
-
+AI Quiz Zone – AI-Based Android Quiz Application
