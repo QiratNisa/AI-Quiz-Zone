@@ -22,3 +22,27 @@
 - Login/Sign Up currently demonstrate navigation only; they do not create real accounts.
 - Leaderboard/history are sample data. No Firebase/database or AI API is connected yet.
 - Gradle wrapper files are not included; Android Studio will use/download its configured Gradle distribution during project sync.
+
+## Application Screenshots
+
+### Login Screen
+![Login Screen](screenshots/login.png)
+
+### Home Screen
+![Home Screen](screenshots/home.png)
+
+### AI Quiz Generator
+![AI Quiz Generator](screenshots/quiz%20generator.png)
+
+### Quiz Questions
+![Quiz Questions](screenshots/quiz%20questions.png)
+
+### Quiz Result
+![Quiz Result](screenshots/quiz%20result.png)
+
+### Result Details
+![Result Details](screenshots/result%202.png)
+
+### Profile Screens
+![Profile Top](screenshots/profile%201.png)
+![Profile Bottom](screenshots/profile%202.png)
